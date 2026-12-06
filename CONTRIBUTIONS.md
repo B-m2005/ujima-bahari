@@ -1,10 +1,10 @@
 # Contributions
 
-One entry per team member, describing what they personally built. Replace the bracketed text with your own words, and keep it accurate: reviewers compare it with the commit history.
+Ujima Bahari was built solo by BRIAN NYAKUNDI. This file records what I built and how I worked.
 
-## [Your full name] (GitHub: [B-m2005](https://github.com/B-m2005))
+## BRIAN NYAKUNDI (GitHub: [B-m2005](https://github.com/B-m2005))
 
-**Role:** [for example, project lead and full-stack developer]
+**Role:** Solo developer: project lead, backend, frontend, QA and deployment
 
 **Problem and product**
 - Identified the problem: small-scale fishers in Mombasa and elsewhere in Kenya cannot finance legal equipment because they lack collateral and have seasonal income.
@@ -12,34 +12,37 @@ One entry per team member, describing what they personally built. Replace the br
 - Wrote the project blueprint and the system architecture and design document.
 
 **Backend (`api/`)**
-- [Authentication with access and rotating refresh tokens]
-- [Application lifecycle, guarantor verification and decision rules]
-- [BMU and fisher management, notifications, audit log]
-- [Prisma schema and migrations]
+- Authentication with 15-minute access tokens and rotating, hashed refresh tokens
+- Application lifecycle, guarantor consent and verification, and approve/reject rules
+- BMU and fisher management, notifications and audit log
+- Prisma schema and migrations
 
 **Frontend (`client/`)**
-- [Fisher dashboard, application form and progress tracker]
-- [Administrator overview, review and management screens]
+- Fisher dashboard, application form and progress tracker
+- Administrator overview, review and management screens
 
 **Testing**
-- [Unit tests for status transitions and approval rules; end-to-end tests for the main flows]
+- Unit tests for status transitions; end-to-end tests for auth, role enforcement, the guarantor rule, single approval and rejection reasons
+
 
 **Deployment and documentation**
 - Deployed the database, API and client on Render and resolved the issues recorded in `DEPLOYMENT.md`.
 - Wrote `README.md`, `DEPLOYMENT.md` and this file.
 
 **Tools and assistance**
-- [State the tools you used, including any AI assistant such as Claude, and how. Follow your course's rules on disclosing AI assistance.]
+- Built with NestJS, Prisma, React, Tailwind, GitHub Actions and Render.
+- Used Claude as an AI assistant for planning, debugging and writing documentation. I reviewed, tested and can explain the code I submitted.
 
-**Where to see this work:** [link to your commits, for example https://github.com/B-m2005/ujima-bahari/commits/main]
 
+**Where to see this work:**... https://github.com/B-m2005/ujima-bahari/commits/main
 ---
 
 ## Working agreements
 
 ### Branching
 - `main` is always deployable.
-- Feature branches: `feat/<name>`, `fix/<name>`, `docs/<name>`. Merge by pull request.
+- Worked solo with small, focused commits to `main`.
+
 
 ### Commits
 Conventional style, for example `feat(applications): require verified guarantor before approval`. Types: `feat`, `fix`, `docs`, `test`, `refactor`, `chore`.
@@ -53,3 +56,6 @@ Conventional style, for example `feat(applications): require verified guarantor 
 - Never commit secrets.
 - Add a test for each business rule.
 - Write plain, specific user-facing text. Errors say what went wrong and what to do.
+
+### Not buit yet
+**Not built yet:** M-PESA disbursement, SMS/USSD access and a Swahili interface. 
