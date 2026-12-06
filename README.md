@@ -1,12 +1,16 @@
 # Ujima Bahari
 
+![CI](https://github.com/B-m2005/ujima-bahari/actions/workflows/ci.yml/badge.svg)
+
 **A digital fisheries finance platform that lets small-scale fishers in Kenya apply for legal fishing equipment, backed by their Beach Management Unit instead of collateral.**
 
 *Ujima* is Swahili for community and togetherness. *Bahari* is the sea. The idea is simple: a fisher's strongest asset is the people who vouch for them.
 
+> **Solo capstone.** Designed, built, tested and deployed by one developer: backend, frontend, QA and deployment.
+
 Built as a PLP Software Engineering capstone. Supports UN SDG 1 (No Poverty), SDG 8 (Decent Work and Economic Growth) and SDG 14 (Life Below Water).
 
-## live Demo
+## Live Demo
 
 | Part | Link |
 | --- | --- |
@@ -202,7 +206,7 @@ Sign in as the seeded admin with the email and password you set in `api/.env`. R
 ### Try it in three minutes
 
 1. Register as a fisher and submit an application with a guarantor.
-2. In a private window, sign in as admin. Open the application, start the review, and mark the guarantor verified.
+2. In a private window, sign in as admin using the demo login above. Open the application, start the review, and mark the guarantor verified.
 3. Approve it. Go back to the fisher window and reload: the tracker is complete and a notification is waiting.
 
 ## API summary
@@ -261,12 +265,31 @@ Ideas for taking this from a working foundation to something fishers can rely on
 | SDG 8: Decent Work and Economic Growth | Helps fishers keep their equipment working and their income stable |
 | SDG 14: Life Below Water | Directs financing toward legal, responsible fishing gear |
 
+
+## How I built it (solo workflow)
+
+- **Planning:** Split the work into milestones: database and auth, applications and guarantor rules, admin review flow, frontend screens, tests and CI, deployment.
+- **Branching:** Feature branches merged into `main` through pull requests.
+- **Quality gates:** GitHub Actions runs the build, unit tests and e2e tests on every push.
+- **Review:** With no teammates, I reviewed each diff myself before merging.
+
+### Challenges and lessons learned
+
+- Free hosting sleeps when idle, so I documented the cold start instead of hiding it.
+- Deploying to Render meant configuring environment variables, CORS and database migrations separately for the API and the static site.
+- I would add M-PESA and USSD first, because that is where fishers would actually use it.
+
+
 ## Documentation
 
 - [DEPLOYMENT.md](DEPLOYMENT.md): how the app is hosted
 - [CONTRIBUTIONS.md](CONTRIBUTIONS.md): branching, commits and standards
 - [docs/decisions.md](docs/decisions.md): engineering decisions and the reasons for them
 
+
 ## Author
 
-Built by B-m2005 as a software engineering capstone, to show how software can address a real financial barrier facing small-scale fishing communities in Kenya.
+**BRIAN NYAKUNDI** ([B-m2005](https://github.com/B-m2005)), PLP Software Engineering, [cohort].
+Contact: [email or LinkedIn].
+
+Built solo as a capstone to show how software can address a real financial barrier facing small-scale fishing communities in Kenya.
