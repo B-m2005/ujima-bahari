@@ -34,7 +34,10 @@ describe('Ujima Bahari API (e2e)', () => {
   });
 
   afterAll(async () => {
-    await prisma.user.deleteMany({ where: { email: { in: [fisher.email, other.email] } } }).catch(() => undefined);
+    // Remove everything this suite created so test data never reaches the demo database.
+    const emails = [fisher.email, other.email];
+    await prisma.financingApplication.deleteMany({ where: { applicant: { email: { in: emails } } } }).catch(() => undefined);
+    await prisma.user.deleteMany({ where: { email: { in: emails } } }).catch(() => undefined);
     await app.close();
   });
 
