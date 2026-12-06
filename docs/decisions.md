@@ -10,3 +10,4 @@
 8. **Decimal money.** Amounts are `Decimal(12,2)` in KES, never floats.
 9. **Refresh token rotation.** Refresh tokens are stored hashed, rotate on every use, and are revoked on logout or suspension.
 10. **Audit trail.** Status history, audit log and notifications are written in the same transaction as the change.
+11. **Limit of two open applications per fisher.** Prevents spam and keeps the review queue manageable.
