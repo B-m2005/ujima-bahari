@@ -6,7 +6,7 @@ Ujima Bahari runs on Render: a PostgreSQL database, the NestJS API as a Web Serv
 | --- | --- | --- |
 | Database | Render PostgreSQL (Oregon, US West) | internal only |
 | API | Render Web Service, free plan | https://ujima-bahari.onrender.com |
-| Client | Render Static Site, free plan | [FRONTEND_URL] |
+| Client | Render Static Site, free plan | https://ujima-bahari-app.onrender.com |
 
 The database and API share a region so they can talk over Render's private network.
 
@@ -14,7 +14,7 @@ The database and API share a region so they can talk over Render's private netwo
 
 1. Render dashboard, **New**, **PostgreSQL**. Name `ujima-bahari-db`, region Oregon (US West), free plan.
 2. Wait for the status **Available**.
-3. Copy the **Internal Database URL**. It is used as `DATABASE_URL` for the API. The **External Database URL** is used only once, to seed the first administrator (step 1.1).
+3. 3. Copy the **Internal Database URL**. It is used as `DATABASE_URL` for the API. The **External Database URL** is used only once, to seed the first administrator (step 1.1).
 
 ## 2. API (`api/`)
 
@@ -45,7 +45,7 @@ Environment variables:
 
 Database migrations are applied by the build command (`prisma migrate deploy`). The build log ends with "Your service is live".
 
-### 1.1 Seeding the first administrator
+### 2.1 Seeding the first administrator
 
 Free Render services have no shell, so the seed runs from a Codespace against the External Database URL:
 
@@ -57,7 +57,7 @@ SEED_ADMIN_PASSWORD="<strong password>" \
 npm run prisma:seed
 ```
 
-It creates the administrator and five demo BMUs. Real BMUs are then added in the admin screen.
+The deployed demo uses a throwaway administrator password, which is published in the README for reviewers. Change it before any real use.
 
 ## 3. Client (`client/`)
 
@@ -105,4 +105,4 @@ Set the API's `CORS_ORIGIN` to the client address and save. The API redeploys. U
 - **Migrations:** create them locally with `npx prisma migrate dev --name <change>`, commit the generated folder, and the build applies them. Never run `migrate dev` against production.
 - **Secrets:** only in Render environment variables. `.env` files are ignored by Git.
 - **Redeploys:** every push to `main` rebuilds the API and the client.
-- **Free database:** Render free databases expire after a limited period. Export the data or upgrade the plan before relying on it long term.
+- - **Free database:** Render free databases expire after a limited period. Export the data or upgrade the plan before relying on it long term.
