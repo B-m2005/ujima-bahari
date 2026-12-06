@@ -5,16 +5,16 @@
 *Ujima* is Swahili for community and togetherness. *Bahari* is the sea. The idea is simple: a fisher's strongest asset is the people who vouch for them.
 
 Built as a PLP Software Engineering capstone. Supports UN SDG 1 (No Poverty), SDG 8 (Decent Work and Economic Growth) and SDG 14 (Life Below Water).
-
-## Live demo
+## live Demo
 
 | Part | Link |
 | --- | --- |
-| Web app | [FRONTEND_URL] |
+| Web app | https://ujima-bahari-app.onrender.com |
 | API health check | https://ujima-bahari.onrender.com/api/v1/health |
 | Source code | https://github.com/B-m2005/ujima-bahari |
 
-The app runs on free hosting. If it has been idle, the first page can take up to a minute to wake up.
+**Demo admin login (for reviewers):** `admi@ujimabahari.co.ke` / `[brian107280]`
+ Fishers can register themselves in the app. The app runs on free hosting, so the first load can take up to a minute.
 
 ---
 
